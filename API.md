@@ -1,0 +1,18 @@
+# API
+
+* [model](#model)
+  * [`name`](#-name)
+  * [`state`](#-state)
+  * [`reduce`](#-reduce)
+  * [`effect`](#-effect)
+  * [`select`](#-select)
+  * [`hook`](#-hook)
+* [action](#action)
+* [select](#select)
+* [init](#init)
+  * [`view`](#-view)
+  * [`router`](#-router)
+  * [`plugins`](#-plugins)
+  * [`middleware`](#-middleware)
+  * [`extraReducers`](#-extraReducers)
+  * [`onError`](#-onError)
