@@ -1,10 +1,10 @@
 # Count
-## 1. `init`
+## 1. Init
 ```js
 import { init } from 'rematch'
 init()
 ```
-## 2. `model`
+## 2. Model
 ```js
 import { model } from 'rematch'
 model({
@@ -15,7 +15,7 @@ model({
   }
 })
 ```
-## 3. `connect`
+## 3. React
 ```jsx
 import react from 'react'
 import { render } from 'react-dom'
