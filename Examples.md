@@ -1,4 +1,4 @@
-# Rematch + react (without rematch react plugin)
+# Rematch + React (without rematch react plugin)
 ## 1. Init
 ```js
 import { init } from 'rematch'
