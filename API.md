@@ -8,7 +8,9 @@
   * [`select`](#-select)
   * [`hook`](#-hook)
 * [action](#action)
-* [select](#select)
+* [select](#select) // not sure if necessary - will probably remove
+* [connect](#connect)
+* [registerConnect](#registerConnect)
 * [init](#init)
   * [`view`](#-view)
   * [`router`](#-router)
