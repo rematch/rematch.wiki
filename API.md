@@ -1,20 +1,20 @@
 # API
 
+## 0.0.0-alpha.0
+
 * [model](#model)
   * [`name`](#-name)
   * [`state`](#-state)
   * [`reduce`](#-reduce)
-  * [`effect`](#-effect)
+  * [`effect`](#-effect) // not implemented yet
   * [`select`](#-select)
-  * [`hook`](#-hook)
-* [action](#action)
-* [select](#select) `// not sure if necessary - will probably remove`
-* [connect](#connect)
-* [registerConnect](#registerConnect) `// will likely be moved into init`
+  * [`hook`](#-hook) // not implemented yet
+* [dispatch](#dispatch) `// previously 'action'`
+* [view](#view) `// previously 'select'`
 * [init](#init)
   * [`view`](#-view)
-  * [`router`](#-router)
-  * [`plugins`](#-plugins)
+  * [`router`](#-router) // not implemented yet
+  * [`plugins`](#-plugins) // not implemented yet
   * [`middleware`](#-middleware)
   * [`extraReducers`](#-extraReducers)
-  * [`onError`](#-onError)
+  * [`onError`](#-onError) // not implemented yet
