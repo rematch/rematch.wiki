@@ -1,18 +1,16 @@
-## 0.0.0-alpha.0
-
+* [init](#init)
+  * [`router`](#-router)
+  * [`plugins`](#-plugins)
+  * [`middleware`](#-middleware)
+  * [`extraReducers`](#-extraReducers)
+  * [`onError`](#-onError)
 * [model](#model)
   * [`name`](#-name)
   * [`state`](#-state)
-  * [`reduce`](#-reduce)
-  * [`effect`](#-effect) `not implemented yet`
-  * [`select`](#-select)
-  * [`hook`](#-hook) `not implemented yet`
-* [dispatch](#dispatch) `previously 'action'`
-* [view](#view) `previously 'select'`
-* [init](#init)
-  * [`view`](#-view)
-  * [`router`](#-router) `not implemented yet`
-  * [`plugins`](#-plugins) `not implemented yet`
-  * [`middleware`](#-middleware)
-  * [`extraReducers`](#-extraReducers)
-  * [`onError`](#-onError) `not implemented yet`
+  * [`reducers`](#-reducers)
+  * [`effects`](#-effects)
+  * [`selectors`](#-selectors)
+  * [`hooks`](#-hooks)
+* [dispatch](#dispatch)
+* [select](#select)
+* [getStore](#getStore)
