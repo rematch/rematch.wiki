@@ -3,7 +3,6 @@
   * [`plugins`](#-plugins)
   * [`middleware`](#-middleware)
   * [`extraReducers`](#-extraReducers)
-  * [`onError`](#-onError)
 * [model](#model)
   * [`name`](#-name)
   * [`state`](#-state)
